@@ -1,1 +1,1 @@
-Welcome to HEDTools!!! Edit
+Welcome to HEDTools!!! 
